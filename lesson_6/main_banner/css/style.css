@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+.body {
+    font-family: Tahoma, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 16px;
+}
+.wrapper {
+    width: 1200px;
+    margin: 0 auto;
+}
+/* чи потрібно задавати висоту взагалі? */
+.header {
+    border-bottom: 0.3px solid #46A35880;
+    padding-top: 25px;
+    margin-bottom: 12px;
+}
+.logo{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 229px;
+}
+.main-menu{
+    display: inline-block;
+    vertical-align:top;
+    margin: 0;
+    padding: 0;
+    /* чи замість падінг лефт треба вирівняти по центру? */
+}
+.main-menu li{
+   display: inline-block;
+   vertical-align:top;
+   margin-right: 50px;
+   padding-bottom: 25px;
+   padding-top: 10px;
+   
+  
+}
+.main-menu a{
+    text-decoration: none;
+    color: inherit;
+    font-weight: 400;
+    line-height: 100%;
+    vertical-align:top;
+    
+}
+.main-menu li:hover{
+    font-weight: 400;
+    border-bottom: 3px solid #46A358;
+    padding-bottom: 22px;
+}
+.login{
+    display: inline-block;
+    /* height: 35px;
+    line-height: 35px; */
+    border: none;
+    background-color: #46A358;
+    border-radius: 6px; 
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-align: center;
+    vertical-align: top;
+    padding-top: 8px;
+    padding-right:17px;
+    padding-bottom: 7px;
+    margin-left: 306px;
+    
+}
+.login img{
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 17px;
+}
+.main-banner{
+  font-size: 0; 
+  background-color: #F5F5F580; 
+  margin-bottom: 17px;
+}
+.main-banner-left{
+    display: inline-block;
+    width: 600px;
+    height: 450px;
+    vertical-align: top;
+    padding-top: 68px;
+    padding-left: 43px;
+    margin-right: 93px;
+}
+.main-banner-right{
+    display: inline-block;
+    width: 507px;
+    height: 450px;
+}
+.p1{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 10%;
+    color: #3D3D3D;
+    margin-bottom: 7px;
+    padding-left: 5px;
+}
+.h1{
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    color: #3D3D3D;
+    margin-bottom: 5px;
+    width: 566px;
+}
+.planet {
+    color: #46A358;
+}
+.p2{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #727272;
+    margin-bottom: 44px;
+    padding-left: 8px;
+}
+.shop-now{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    padding: 11px 27px 9px 26px;
+    background-color: #46A358;
+    border-radius: 6px;
+    border:none;
+    font-family: Tahoma, sans-serif;
+    margin-bottom: 94px;
+}
