@@ -1,0 +1,5 @@
+git checkout main (переключение на осн.)
+git checkout -b название ветки
+git add 
+git commit -m "..."
+git push -u origin название ветки
